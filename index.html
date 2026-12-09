@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#1b1c30">
+  <meta name="description" content="观看上饶天选之子《升本后醒来》的像素 RPG 二创 MV。从宿舍的闹钟到校门口的最后一段路。">
+  <title>升本后醒来 · 上饶天选之子 | 像素放映室</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #171828;
+      --sky: #202136;
+      --paper: #fff1cc;
+      --muted: #c8bcc9;
+      --accent: #ffcd78;
+      --line: #565365;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(ellipse at 50% 0, #35314a, var(--ink) 74%);
+      color: var(--paper);
+      font: 1rem/1.6 "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    main { width: min(100% - 2rem, 65rem); margin: 0 auto; padding: 1.25rem 0 3.5rem; }
+    .marquee {
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      margin-bottom: 1rem; font-size: .875rem;
+    }
+    .room { display: inline-flex; align-items: center; gap: .75rem; font-weight: 700; letter-spacing: .12em; }
+    .room::before {
+      content: ""; width: 4px; height: 16px; margin-right: 12px; background: var(--accent);
+      box-shadow: 4px 0 var(--accent), 8px 0 0 -1px var(--accent), 12px 0 0 -1px var(--accent);
+      clip-path: polygon(0 0, 400% 50%, 0 100%);
+    }
+    .spec { color: var(--muted); font: .8rem/1.4 ui-monospace, monospace; }
+    .screen {
+      padding: 3px; background: #454052; border: 1px solid #817586;
+      box-shadow: inset 0 0 0 1px #332d3e, 3px 4px 0 #0e101b;
+    }
+    video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; background: #10121d; }
+    .details { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin: 1.7rem 0; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.75rem); line-height: 1.18; letter-spacing: .045em; }
+    .byline { margin: .5rem 0 0; color: var(--muted); }
+    a { color: var(--accent); text-underline-offset: .24em; }
+    a:hover { color: #fff3cf; }
+    a:focus-visible, video:focus-visible { outline: 3px solid #9be1cb; outline-offset: 4px; }
+    .download {
+      display: inline-flex; align-items: center; gap: .65rem; min-height: 44px; padding: .5rem 1rem;
+      color: var(--paper); font-size: .925rem; text-decoration: none;
+      border: 1px solid #968596; background: #373449; box-shadow: 2px 2px 0 #111320;
+    }
+    .download:hover { background: #484055; }
+    .download span { color: var(--accent); font: 1.2em/1 monospace; }
+    .credits { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+    h2 { margin: 0 0 .8rem; color: var(--paper); font-size: 1rem; }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: .5rem 1.15rem; margin: 0; font-size: .925rem; }
+    dt { color: var(--muted); }
+    dd { margin: 0; overflow-wrap: anywhere; }
+    @media (min-width: 680px) {
+      main { padding-top: 2rem; }
+      .screen { padding: 6px; }
+      .details { margin: 1.8rem 0 2rem; }
+    }
+    @media (max-width: 390px) {
+      main { width: calc(100% - 1.4rem); }
+      dl { gap: .5rem .7rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="marquee">
+      <span class="room">像素放映室</span>
+      <span class="spec">720p · 02:52</span>
+    </header>
+    <div class="screen">
+      <video controls playsinline preload="metadata" poster="./poster.jpg"
+             width="1280" height="720" aria-label="播放《升本后醒来》像素 RPG 音乐短片，附画面内中文字幕">
+        <source src="./mv.mp4" type="video/mp4">
+        你的浏览器无法嵌入此视频。<a href="./mv.mp4">打开 MP4 文件</a>
+      </video>
+    </div>
+    <div class="details">
+      <div>
+        <h1>升本后醒来</h1>
+        <p class="byline">上饶天选之子 · 像素 RPG 二创 MV</p>
+      </div>
+      <a class="download" href="./mv.mp4" download="升本后醒来-像素RPG-MV.mp4"><span aria-hidden="true">↓</span>下载 MV</a>
+    </div>
+    <section class="credits" aria-labelledby="credits-heading">
+      <h2 id="credits-heading">制作署名</h2>
+      <dl>
+        <dt>原曲</dt>
+        <dd>上饶天选之子《升本后醒来》 · <a href="https://music.163.com/song?id=3442747167">收听原曲</a></dd>
+        <dt>影像制作</dt>
+        <dd>本片原创分镜与程序像素动画</dd>
+        <dt>借鉴项目</dt>
+        <dd><a href="https://github.com/10291124jcjc-dotcom/pixel-rpg-mv-skill">pixel-rpg-mv-skill</a> · 作者 10291124jcjc-dotcom</dd>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>
